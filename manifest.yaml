@@ -1,0 +1,12 @@
+---
+applications:
+  - name: my-springboot-app
+    path: target/Library-1.0-SNAPSHOT.jar
+    buildpacks:
+      - https://github.com/cloudfoundry/java-buildpack.git
+    memory: 512M
+    disk_quota: 512M
+    instances: 1
+    timeout: 180
+    env:
+      JBP_CONFIG_OPEN_JDK_JRE: '{ jre: { version: 17.+ } }'

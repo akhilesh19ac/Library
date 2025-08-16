@@ -1,0 +1,6 @@
+2025-08-16 14:37:55.683000+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLDataException: Data conversion error converting "'deepika' (BOOK: ""PUBLISH_YEAR"" INTEGER NOT NULL)"; SQL statement:
+INSERT INTO "PUBLIC"."BOOK"("ID","AUTHOR","PUBLISH_YEAR","TITLE")VALUES(?,?,?,?) [22018-224]
+2025-08-16 14:37:55.687797+05:30 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLDataException: Data conversion error converting "'deepika' (BOOK: ""PUBLISH_YEAR"" INTEGER NOT NULL)"; SQL statement:
+INSERT INTO "PUBLIC"."BOOK"("ID","AUTHOR","PUBLISH_YEAR","TITLE")VALUES(?,?,?,?) [22018-224]
